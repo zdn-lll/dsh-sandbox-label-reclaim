@@ -4,16 +4,16 @@
   "description": "A per-workspace composer switch for the Windows Low integrity label DSH's sandbox leaves on workspace folders: ON applies the label, OFF restores Medium integrity.",
   "license": "MIT",
   "author": {
-    "name": "zhangdingnian",
-    "url": "https://github.com/zhangdingnian"
+    "name": "zdn-lll",
+    "url": "https://github.com/zdn-lll"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zhangdingnian/dsh-sandbox-label-reclaim.git"
+    "url": "git+https://github.com/zdn-lll/dsh-sandbox-label-reclaim.git"
   },
-  "homepage": "https://github.com/zhangdingnian/dsh-sandbox-label-reclaim#readme",
+  "homepage": "https://github.com/zdn-lll/dsh-sandbox-label-reclaim#readme",
   "bugs": {
-    "url": "https://github.com/zhangdingnian/dsh-sandbox-label-reclaim/issues"
+    "url": "https://github.com/zdn-lll/dsh-sandbox-label-reclaim/issues"
   },
   "keywords": [
     "dsh",

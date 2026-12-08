@@ -19,7 +19,7 @@ Plugins and a **Low label** switch appears in the composer toolbar.
 ### From source
 
 ```bat
-git clone https://github.com/zhangdingnian/dsh-sandbox-label-reclaim.git
+git clone https://github.com/zdn-lll/dsh-sandbox-label-reclaim.git
 ```
 
 Plugins → Add plugin → pick the cloned directory (a local directory install is

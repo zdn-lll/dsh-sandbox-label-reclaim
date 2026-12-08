@@ -23,7 +23,7 @@ dsh-sandbox-label-reclaim
 ### 从 GitHub 源码
 
 ```bat
-git clone https://github.com/zhangdingnian/dsh-sandbox-label-reclaim.git
+git clone https://github.com/zdn-lll/dsh-sandbox-label-reclaim.git
 ```
 
 DSH →「插件」→ 添加插件 → 选择克隆下来的目录（本地目录是 link 安装，改完文件重载插件即可生效）。

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sandbox-Label zurücksetzen",
+    "description": "Ein Schalter pro Arbeitsbereich in der Eingabeleiste: AN setzt dasselbe Low-Integritätslabel, das die Sandbox von DSH verwendet; AUS stellt die mittlere Integrität wieder her. Die Einstellung gilt für alle Sitzungen des Arbeitsbereichs, liegt auf dem Host und wird beim Start erneut gesetzt."
+  }
+}

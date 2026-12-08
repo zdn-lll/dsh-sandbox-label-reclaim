@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Recuperación de etiquetas del sandbox",
+    "description": "Un interruptor por espacio de trabajo en la barra de entrada: activado aplica la misma etiqueta de integridad baja que usa el sandbox de DSH; desactivado restaura la integridad media. El ajuste es común a todas las sesiones del espacio, se guarda en el Host y se reafirma al arrancar."
+  }
+}

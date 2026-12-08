@@ -1,0 +1,22 @@
+<svg width="640" height="300" viewBox="0 0 640 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Low integrity folder reclaimed to Medium integrity">
+  <!-- left: a folder stamped Low, carrying a red down badge -->
+  <path d="M64 122 Q64 104 82 104 H116 L128 118 H186 Q204 118 204 136 V186 Q204 204 186 204 H82 Q64 204 64 186 Z" fill="#5B6478"/>
+  <path d="M64 140 H204 V150 H64 Z" fill="#FFFFFF" opacity="0.18"/>
+  <circle cx="186" cy="186" r="24" fill="#FFFFFF"/>
+  <circle cx="186" cy="186" r="20" fill="#C2413B"/>
+  <path d="M176 180 L186 190 L196 180" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- middle: the reclaim direction -->
+  <path d="M262 214 H282" stroke="#9AA3B5" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M256 180 H282" stroke="#9AA3B5" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+  <path d="M250 146 H282" stroke="#9AA3B5" stroke-width="4" stroke-linecap="round" opacity="0.28"/>
+  <path d="M320 212 V112" stroke="#2FB67C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M298 132 L320 106 L342 132" stroke="#2FB67C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- right: the same folder at Medium integrity -->
+  <path d="M436 122 Q436 104 454 104 H488 L500 118 H558 Q576 118 576 136 V186 Q576 204 558 204 H454 Q436 204 436 186 Z" fill="#4F6BED"/>
+  <path d="M436 140 H576 V150 H436 Z" fill="#FFFFFF" opacity="0.2"/>
+  <circle cx="558" cy="186" r="24" fill="#FFFFFF"/>
+  <circle cx="558" cy="186" r="20" fill="#2FB67C"/>
+  <path d="M548 186.5 L555 193.5 L569 178" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,73 @@
+{
+  "name": "dsh-sandbox-label-reclaim",
+  "version": "2.0.0",
+  "description": "A per-workspace composer switch for the Windows Low integrity label DSH's sandbox leaves on workspace folders: ON applies the label, OFF restores Medium integrity.",
+  "license": "MIT",
+  "author": {
+    "name": "zhangdingnian",
+    "url": "https://github.com/zhangdingnian"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhangdingnian/dsh-sandbox-label-reclaim.git"
+  },
+  "homepage": "https://github.com/zhangdingnian/dsh-sandbox-label-reclaim#readme",
+  "bugs": {
+    "url": "https://github.com/zhangdingnian/dsh-sandbox-label-reclaim/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "sandbox",
+    "windows",
+    "integrity-level",
+    "low-integrity",
+    "acl"
+  ],
+  "type": "module",
+  "icon": "./icon.svg",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "exit-repair.mjs",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check lib/reclaim.js && node --check exit-repair.mjs",
+    "prepublishOnly": "npm run check"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

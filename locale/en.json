@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sandbox label reclaim",
+    "description": "A per-workspace switch in the composer toolbar: ON applies the same Low integrity label DSH's sandbox uses, OFF restores Medium integrity. The setting is shared by every session of the workspace, stored on the Host, and re-asserted at startup.",
+    "detail": "docs/DETAIL.md"
+  }
+}

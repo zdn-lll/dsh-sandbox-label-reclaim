@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Recuperação de rótulos do sandbox",
+    "description": "Um interruptor por espaço de trabalho na barra de entrada: ligado aplica o mesmo rótulo de integridade baixa usado pelo sandbox do DSH; desligado restaura a integridade média. O ajuste é compartilhado por todas as sessões do espaço, fica no Host e é reaplicado na inicialização."
+  }
+}

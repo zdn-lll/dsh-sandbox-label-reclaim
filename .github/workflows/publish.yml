@@ -1,0 +1,35 @@
+name: publish
+
+# Publishing is tag-driven: push a tag like v2.0.0 and this workflow validates
+# the package, then publishes it to npm with provenance. Requires the repository
+# secret NPM_TOKEN (an npm "Automation" token).
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - name: Validate the bundle
+        run: |
+          node --check index.js
+          node --check client.js
+          node --check lib/reclaim.js
+          node --check exit-repair.mjs
+          npm pack --dry-run
+      - name: Publish to npm
+        run: npm publish --access public --provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

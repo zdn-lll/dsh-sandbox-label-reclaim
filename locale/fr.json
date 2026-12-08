@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Récupération des étiquettes du bac à sable",
+    "description": "Un interrupteur par espace de travail dans la barre de saisie : activé, il applique l'étiquette d'intégrité basse utilisée par le bac à sable de DSH ; désactivé, il rétablit l'intégrité moyenne. Le réglage est partagé par toutes les sessions de l'espace, stocké sur l'Hôte et réappliqué au démarrage."
+  }
+}

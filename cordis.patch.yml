@@ -1,0 +1,20 @@
+# One Host row: it owns the `sandboxWorkspaceLabel` Remote namespace (the
+# composer switch), the per-workspace switch file, and the enforcement that
+# keeps an opted-out workspace at Medium integrity. The browser half is
+# declared by `dsh.client` in package.json.
+- insert:
+    - id: sandbox-label-reclaim
+      name: dsh-sandbox-label-reclaim
+      config:
+        # While a workspace's switch is OFF, re-check it after the agent goes
+        # idle (DSH re-applies the label during a sandboxed write).
+        repairOnIdle: true
+        idleDelayMs: 1200
+        # Reclaim the remaining OFF workspaces once this Host exits, through a
+        # detached janitor (survives a crash or force-kill).
+        repairOnExit: true
+        # false = set the inheritable Medium label on the root only; Windows
+        # propagates it through the tree in one pass.
+        deep: false
+        # Per-icacls budget for a very large tree.
+        timeoutMinutes: 30
